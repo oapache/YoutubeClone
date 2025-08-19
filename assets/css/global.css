@@ -1,0 +1,345 @@
+/* Configuração base para 1rem = 10px */
+html {
+    font-size: 62.5%; /* 16px * 0.625 = 10px */
+}
+
+* {
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+}
+
+/* configurações iniciais do nav-bar */
+.content-navbar {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(230, 228, 228);
+    padding: 1rem; /* 10px */
+    border-bottom: 0.1rem solid;
+}
+
+.youtube-logo-navbar {
+    height: 2.5rem;
+}
+
+/* centralizar elemento de pesquisa */
+.content-navbar .search-box {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    max-width: 60rem;
+    margin: 0 2rem;
+}
+
+/* ajustes na barra de pesquisa */
+.content-navbar .search-box input {
+    flex: 1;
+    height: 4rem;
+    padding: 0 1rem;
+    border: 0.1rem solid #ccc;
+    border-radius: 0.2rem 0 0 0.2rem;
+    font-size: 1.6rem;
+}
+
+.content-navbar .search-button {
+    height: 4rem;
+    padding: 0 2rem;
+    border: 0.1rem solid #ccc;
+    border-left: none;
+    border-radius: 0 0.2rem 0.2rem 0;
+    background: #f8f8f8;
+    cursor: pointer;
+}
+
+/* area do usuario */
+.content-navbar .user-area {
+    display: flex;
+    align-items: center;
+    gap: 1rem; /* 10px */
+}
+
+.user-area button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0.8rem;
+    border-radius: 50%;
+}
+
+.user-area button:hover {
+    background-color: rgba(0,0,0,0.1);
+}
+
+/* LAYOUT PRINCIPAL CORRIGIDO */
+.main-content {
+    display: flex;
+    max-width: 120rem;
+    margin: 2rem auto;
+    gap: 2rem;
+    padding: 0 2rem;
+}
+
+/* SEÇÃO DO VIDEO - COLUNA ESQUERDA */
+.video-section {
+    flex: 2;
+    min-width: 0;
+}
+
+.main-conteiner {
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+.main-conteiner img {
+    width: 100%;
+    height: auto;
+    border-radius: 1rem;
+}
+
+.main-conteiner p {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 1rem 0;
+    line-height: 1.3;
+}
+
+/* AÇÕES DO USUÁRIO */
+.user-action {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.channel-info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex: 1;
+}
+
+.user-action .logo-dio {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+}
+
+.channel-details {
+    display: flex;
+    flex-direction: column;
+}
+
+.subscribe-sub {
+    font-size: 1.4rem;
+    line-height: 1.3;
+}
+
+.user-action .subscribe {
+    background-color: #ff0000;
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 2rem;
+    font-size: 1.4rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.user-action .subscribe:hover {
+    background-color: #cc0000;
+}
+
+/* BOTÕES DE AÇÃO */
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.user-action .like,
+.user-action .dislike-button,
+.user-action .share-button {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 1rem;
+    border-radius: 2rem;
+    font-size: 1.2rem;
+    transition: background-color 0.3s;
+}
+
+.user-action .like:hover,
+.user-action .dislike-button:hover,
+.user-action .share-button:hover {
+    background-color: rgba(0,0,0,0.1);
+}
+
+.user-action .like-text,
+.user-action .dislike-text {
+    font-size: 1.2rem;
+    margin: 0;
+    padding: 0;
+}
+
+/* DESCRIÇÃO */
+.description-box {
+    background-color: #f2f2f2;
+    padding: 2rem;
+    border-radius: 1rem;
+    margin-bottom: 2rem;
+}
+
+.description-box p:first-child {
+    font-weight: bold;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.description-box p:last-child {
+    font-size: 1.4rem;
+    line-height: 1.5;
+    color: #333;
+    margin: 0;
+}
+
+/* VÍDEOS RELACIONADOS - COLUNA DIREITA CORRIGIDA */
+.more-videos {
+    flex: 1;
+    min-width: 30rem;
+}
+
+.related-videos-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+}
+
+.video-item {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.video-item:hover {
+    opacity: 0.8;
+}
+
+.video-item img {
+    width: 16rem;
+    height: 9rem;
+    border-radius: 0.8rem;
+    object-fit: cover;
+}
+
+.description-more-videos {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.description-more-videos p:first-child {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    line-height: 1.3;
+}
+
+.description-more-videos p:nth-child(2) {
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 0.5rem;
+}
+
+.description-more-videos p:last-child {
+    font-size: 1.2rem;
+    color: #666;
+    margin: 0;
+}
+
+.more-videos button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+
+@media (max-width: 1024px) {
+    .main-content {
+        flex-direction: column;
+    }
+    
+    .more-videos {
+        min-width: auto;
+    }
+    
+    .video-item {
+        max-width: 50rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .content-navbar {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+    
+    .content-navbar .search-box {
+        order: 3;
+        width: 100%;
+        margin: 1rem 0 0 0;
+    }
+    
+    .user-action {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    
+    .action-buttons {
+        flex-wrap: wrap;
+    }
+    
+    .video-item {
+        flex-direction: column;
+        max-width: none;
+    }
+    
+    .video-item img {
+        width: 100%;
+        height: 18rem;
+    }
+    
+    .main-conteiner p {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 480px) {
+    html {
+        font-size: 55%;
+    }
+    
+    .main-content {
+        padding: 0 1rem;
+    }
+    
+    .main-conteiner p {
+        font-size: 1.6rem;
+    }
+}
